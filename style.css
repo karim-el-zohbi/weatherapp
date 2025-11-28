@@ -1,0 +1,204 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+/* this import is for the font poppins call from google fonts */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  /* make sure that all boxes looks the same */
+  font-family: "Poppins", sans-serif;
+  color: white;
+  font-weight: 600;
+  overflow: hidden;
+  /* removes the scrollbar */
+}
+body {
+  background: url("assets/assets/bg.jpg");
+  width: 100%;
+  height: 100dvh;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+body::before {
+  content: "";
+  /* adds nothing before an element */
+  position: absolute;
+  width: 100%;
+  height: 100dvh;
+  border: 1px solid black;
+  background: rgb(0, 0, 0, 0.15);
+  backdrop-filter: blur(15px);
+}
+/* header start */
+.main-header {
+  width: 300px;
+  height: 496px;
+  z-index: 1;
+  /* make sure that the main header is infront of the body  */
+  background: linear-gradient(
+    to top,
+    rgb(0, 0, 0, 0.15),
+    rgb(255, 255, 255, 0.15)
+  );
+  border-radius: 12px;
+  padding: 20px;
+  backdrop-filter: blur(15px);
+  /* Apply a 15px blur to the backdrop */
+}
+.header {
+  position: relative;
+  /* border: 1px solid black; */
+  margin-bottom: 25px;
+}
+.input-search {
+  width: 100%;
+  padding: 10px 16px;
+  border-radius: 99px;
+  border: 3px solid transparent;
+  background: rgb(0, 0, 0, 0.15);
+  outline: none;
+  /* removing the border of the input */
+  font-weight: 500;
+  transition: 0.25s border;
+  /* transiton the border for 0.25seconds long */
+  padding-right: 45px;
+  color: white;
+}
+.input-search::placeholder {
+  color: rgb(255, 255, 255, 0.75);
+  /* styling the placeholder of an input */
+}
+.input-search:focus {
+  border: 3px solid rgb(0, 0, 0, 0.15);
+  /* focus when the input is clicked its focus =true */
+}
+.search-button {
+  position: absolute;
+  right: 16px;
+  top: 50%;
+  transform: translateY(-50%);
+  /* moves the element up by 50% of its 
+  own height without affecting the document flow */
+  background: none;
+  display: flex;
+  border: none;
+  cursor: pointer;
+}
+/* header end */
+/* utitlities */
+.reg-txt {
+  font-weight: 400;
+}
+.material-symbols-outlined {
+  color: white;
+}
+/* utitlities */
+/* weather info start */
+.weather-info {
+  /* border: 1px solid white; */
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+.location-date-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.location {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.weather-summary-container {
+  display: flex;
+  justify-content: space-between;
+  /* equaly spaces between the elements */
+  align-items: center;
+}
+.weather-summary-img {
+  /* border: solid; */
+  width: 120px;
+  height: 120px;
+}
+.weather-summary-info {
+  text-align: end;
+  /* puts the text in the end of its father element */
+}
+/* weather info end */
+/* weather condition start */
+.weather-condition-container {
+  /* border: solid; */
+  display: flex;
+  justify-content: space-between;
+}
+.condition-item {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.condition-item span {
+  font-size: 30px;
+}
+/* weather condition end */
+/* forecast items start */
+.forecast-items-container {
+  display: flex;
+  gap: 15px;
+  overflow: scroll;
+  /* intialize the scrollbar for the element */
+  padding-bottom: 12px;
+  overflow-y: hidden;
+  /* hides the vertical scrollbar  */
+}
+.forecast-items-container::-webkit-scrollbar {
+  height: 8px;
+}
+.forecast-items-container::-webkit-scrollbar-track {
+  background: rgb(0, 0, 0, 0.1);
+  border-radius: 99px;
+  /* is for the background of the scrollbar */
+}
+.forecast-items-container::-webkit-scrollbar-thumb {
+  background: rgb(0, 0, 0, 0.15);
+  border-radius: 99px;
+  /* is for the draggable element of the scrollbar */
+}
+.forecast-items {
+  min-width: 70px;
+  background: rgb(255, 255, 255, 0.1);
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 10px;
+  align-items: center;
+  border-radius: 12px;
+  transition: 0.3s background;
+  /* initialiaze hover pseudo element with hover of 0.3seconds */
+}
+.forecast-items:hover {
+  background: rgb(255, 255, 255, 0.15);
+}
+.forecast-item-img {
+  width: 35xp;
+  height: 35px;
+}
+/* forecast items end */
+
+/* weather message start */
+.section-message {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 15px;
+  margin-top: 25%;
+}
+.section-message img {
+  height: 100px;
+  width: fit-content;
+}
+
+/* weather message end */

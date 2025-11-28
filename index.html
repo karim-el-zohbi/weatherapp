@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Weather Webapp</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="/script.js" defer></script>
+    <!-- defer means to execute the after the html before DOM -->
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200"
+    />
+    <!-- calling for google svg (all) -->
+  </head>
+  <body>
+    <main class="main-header">
+      <!-- header section -->
+      <header class="header">
+        <input type="text" class="input-search" placeholder="search city" />
+        <button class="search-button">
+          <span class="material-symbols-outlined"> search </span>
+        </button>
+      </header>
+      <!-- weather info section -->
+      <section class="weather-info" style="display: none">
+        <!-- location and date section -->
+        <div class="location-date-container">
+          <div class="location">
+            <span class="material-symbols-outlined"> location_on </span>
+            <h4 class="country-txt reg-txt">Beirut</h4>
+          </div>
+          <h5 class="current-date-txt">wed, 08 Jun</h5>
+        </div>
+        <!-- weather summary info section -->
+        <div class="weather-summary-container">
+          <img
+            src="assets/assets/weather/clear.svg"
+            alt="clear"
+            class="weather-summary-img"
+          />
+          <div class="weather-summary-info">
+            <h1 class="temp-txt">29°C</h1>
+            <h3 class="condition-txt reg-txt">Clouds</h3>
+          </div>
+        </div>
+        <!-- weather condition section -->
+        <div class="weather-condition-container">
+          <!-- condition humidity section -->
+          <div class="condition-item">
+            <span class="material-symbols-outlined"> water_drop </span>
+            <div class="condition-info">
+              <h5 class="reg-txt">humidity</h5>
+              <h5 class="humidity-value">55</h5>
+            </div>
+          </div>
+          <!-- condition wind section -->
+          <div class="condition-item">
+            <span class="material-symbols-outlined"> air </span>
+            <div class="condition-info">
+              <h5 class="reg-txt">Wind Speed</h5>
+              <h5 class="wind-value">55km/h</h5>
+            </div>
+          </div>
+        </div>
+        <!-- forecast items section -->
+        <div class="forecast-items-container">
+          <!-- one forecast item -->
+          <div class="forecast-items">
+            <h5 class="forecast-item-date reg-txt">09 Jun</h5>
+            <img
+              src="assets/assets/weather/thunderstorm.svg"
+              alt="alt"
+              class="forecast-item-img"
+            />
+            <h5 class="forecast-item-temp">29°C</h5>
+          </div>
+          <!-- one forecast item -->
+          <div class="forecast-items">
+            <h5 class="forecast-item-date reg-txt">09 Jun</h5>
+            <img
+              src="assets/assets/weather/thunderstorm.svg"
+              alt="alt"
+              class="forecast-item-img"
+            />
+            <h5 class="forecast-item-temp">29°C</h5>
+          </div>
+          <!-- one forecast item -->
+          <div class="forecast-items">
+            <h5 class="forecast-item-date reg-txt">09 Jun</h5>
+            <img
+              src="assets/assets/weather/thunderstorm.svg"
+              alt="alt"
+              class="forecast-item-img"
+            />
+            <h5 class="forecast-item-temp">29°C</h5>
+          </div>
+          <!-- one forecast item -->
+          <div class="forecast-items">
+            <h5 class="forecast-item-date reg-txt">09 Jun</h5>
+            <img
+              src="assets/assets/weather/thunderstorm.svg"
+              alt="alt"
+              class="forecast-item-img"
+            />
+            <h5 class="forecast-item-temp">29°C</h5>
+          </div>
+          <!-- one forecast item -->
+          <div class="forecast-items">
+            <h5 class="forecast-item-date reg-txt">09 Jun</h5>
+            <img
+              src="assets/assets/weather/thunderstorm.svg"
+              alt="alt"
+              class="forecast-item-img"
+            />
+            <h5 class="forecast-item-temp">29°C</h5>
+          </div>
+          <!-- one forecast item -->
+          <div class="forecast-items">
+            <h5 class="forecast-item-date reg-txt">09 Jun</h5>
+            <img
+              src="assets/assets/weather/thunderstorm.svg"
+              alt="alt"
+              class="forecast-item-img"
+            />
+            <h5 class="forecast-item-temp">29°C</h5>
+          </div>
+        </div>
+      </section>
+      <!-- search message section -->
+      <section class="search-city section-message">
+        <img src="assets/assets/message/search-city.png" alt="hello world" />
+        <h1 class="">Search City</h1>
+        <h4 class="reg-txt">find out the weather conditions for the city</h4>
+      </section>
+      <!-- city not found section -->
+      <section class="not-found section-message" style="display: none">
+        <img src="assets/assets/message/not-found.png" alt="hello world" />
+        <h1 class="">City Not Found</h1>
+        <h4 class="reg-txt">Please Search for a valid city</h4>
+      </section>
+    </main>
+  </body>
+</html>
